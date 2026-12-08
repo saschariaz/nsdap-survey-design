@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>NSDAP Survey — Decoupled 4×4 Design Walkthrough (v0.13.1)</title>
+  <title>NSDAP Survey — Decoupled 4×4 Design Walkthrough (v0.13.2)</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -97,7 +97,7 @@
   <div class="wrap">
     <header>
       <div>
-        <p class="eyebrow">NSDAP Membership Lookup Study · Survey Draft v0.13.1 (Live on MPI Server)</p>
+        <p class="eyebrow">NSDAP Membership Lookup Study · Survey Draft v0.13.2 (Live on MPI Server)</p>
         <h1>Decoupled 4×4 Symmetric Survey Design</h1>
         <p class="sub">
           A single-wave archival lookup experiment pairing a one-page pre-outcome historical contextualization module with a causally identified post-outcome behavioral information-seeking measure across both search strata.
@@ -228,7 +228,7 @@
           </div>
           <div class="box sub-xs">
             <strong style="color:var(--fg);">Step 9 · Debrief &amp; Chosen Article</strong>
-            <p style="margin:4px 0 0;">Balanced debrief (incl. 1922–1927 HJ cohorts) and archival research links led by Cologne NS-DOK <strong>SpureNSuche</strong> (<code>spurensuche-ns.de</code>), exact chosen ~100–120 word article from Step 6c (skipped on opt-out), optional extra search, and family-story question.</p>
+            <p style="margin:4px 0 0;">Balanced debrief (incl. 1922–1927 HJ cohorts) and archival research links led by Cologne NS-DOK <strong>SpureNSuche</strong> (<code>spurensuche-ns.de</code>), exact chosen ~95–120 word article from Step 6c (skipped on opt-out), optional extra search, and family-story question.</p>
           </div>
         </div>
       </div>
@@ -248,9 +248,9 @@
       </div>
 
       <div class="legend">
-        <span><span class="hl-shared" style="color:var(--fg);">Shared factual skeleton &amp; figures</span> (28 words Card · 21 words No-Card)</span>
-        <span><span class="hl-crit" style="color:var(--fg);">Critical emphasis (IC)</span> (37 words Card · 41 words No-Card)</span>
-        <span><span class="hl-mit" style="color:var(--fg);">Mitigating emphasis (IM)</span> (40 words Card · 40 words No-Card)</span>
+        <span><span class="hl-shared" style="color:var(--fg);">Short neutral shared opening</span> (12 words Card · 10 words No-Card)</span>
+        <span><span class="hl-crit" style="color:var(--fg);">Critical emphasis (IC)</span> (44 words Card · 42 words No-Card)</span>
+        <span><span class="hl-mit" style="color:var(--fg);">Mitigating emphasis (IM)</span> (43 words Card · 40 words No-Card)</span>
       </div>
 
       <div id="treatment-cards" class="grid-2"></div>
@@ -285,7 +285,7 @@
               <li><strong style="color:var(--fg);">Causal Card effect (I vs. K):</strong> Tests whether learning an ancestor held an NSDAP card increases demand for mitigating context or opt-out avoidance.</li>
               <li><strong style="color:var(--fg);">Causal No-Card effect (I vs. K):</strong> Tests whether learning no card was found alters demand for background reading and headline slant.</li>
               <li><strong style="color:var(--fg);">Exploratory framing spillover (IC &amp; IM):</strong> Registered as exploratory because IC/IM respondents already viewed a concise context box on the result page.</li>
-              <li><strong style="color:var(--fg);">Genuine delivery at Step 9:</strong> Respondents receive the exact ~100–120 word factual article matching their chosen headline (or skip the page automatically on opt-out).</li>
+              <li><strong style="color:var(--fg);">Genuine delivery at Step 9:</strong> Respondents receive the exact ~95–120 word factual article matching their chosen headline (or skip the page automatically on opt-out).</li>
             </ul>
           </div>
         </div>
@@ -304,11 +304,11 @@
           pre: '<strong>1 page:</strong> Unadorned card scan (inline modal zoom) or named No-Card result + factual archive note.',
           note: 'Isolates the pure effect of archival revelation (I vs. K).' },
         { code: 'IC', name: 'Result + Critical', n: '250 / 375', cls: 'b-crit', badge: 'badge-crit',
-          pre: '<strong>1 page:</strong> Same result + concise 65-word (Card) / 62-word (No-Card) critical context box.',
-          note: 'Shared factual skeleton + critical historical perspective.' },
+          pre: '<strong>1 page:</strong> Same result + concise 56-word (Card) / 52-word (No-Card) critical context box.',
+          note: 'Short neutral opening (10–12w) + critical historical perspective.' },
         { code: 'IM', name: 'Result + Mitigating', n: '250 / 375', cls: 'b-mit', badge: 'badge-mit',
-          pre: '<strong>1 page:</strong> Same result + concise 68-word (Card) / 61-word (No-Card) mitigating context box.',
-          note: 'Identical shared factual skeleton + mitigating historical perspective.' }
+          pre: '<strong>1 page:</strong> Same result + concise 55-word (Card) / 50-word (No-Card) mitigating context box.',
+          note: 'Identical short neutral opening (10–12w) + mitigating historical perspective.' }
       ]
     };
 
@@ -336,20 +336,20 @@
           body: `<div class="box-dashed"><div class="kicker">Neutral Transition Screen</div><p class="mt-2" style="margin-bottom:6px;">Vielen Dank für Ihre Angaben. Bevor wir Ihnen das Ergebnis der Archivsuche zeigen, bitten wir Sie noch um einige allgemeine Einschätzungen.</p><p class="sub-xs"><em>Unadorned card result is shown at Step 7 after outcomes and Step 6c seeking.</em></p></div>` },
         { code: 'I · Result Only', badge: 'badge-info', pages: '1 page (unadorned card scan)', cls: 'b-primary',
           body: `<div class="box"><p style="margin:0 0 8px;font-weight:700;">Ergebnis der Suche</p><p style="margin:0 0 10px;">Wir haben in der Mitgliederkartei der NSDAP eine Karte gefunden, die zu Ihren Angaben passt. <strong>Laut NSDAP-Mitgliederkartei wurde [Name] am [Datum] in die NSDAP aufgenommen.</strong></p><div class="box-dashed sub-xs" style="text-align:center;">[ Original NARA NSDAP Membership Card Scan + Transcribed Line + Inline Modal Zoom ]</div><p class="sub-xs mt-2">Unadorned archival result without an interpretive box, isolating the pure revelation contrast (I vs. K).</p></div>` },
-        { code: 'IC · Result + Critical Context', badge: 'badge-crit', pages: '1 page (Card + 65-word box)', cls: 'b-crit',
-          body: `<div class="box"><p class="sub-xs" style="border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:10px;">Same Card Result &amp; Scan as Arm I, followed directly by:</p><div class="quote-box"><div class="kicker" style="margin-bottom:6px;">Historische Einordnung</div><span class="hl-shared">Zwischen 1925 und 1945 traten rund zehn Millionen Menschen der NSDAP bei; über 80 Prozent der erwachsenen Bevölkerung blieben der Partei fern. Eine gesetzliche Beitrittspflicht gab es nicht.</span> <span class="hl-crit">Historiker betonen daher die Freiwilligkeit und politische Bedeutung des Beitritts: Wer ein Parteibuch beantragte, traf eine aktive Entscheidung, die die große Mehrheit nicht traf. Erst durch diese breite Basis an Parteimitgliedern konnte die Diktatur im Alltag funktionieren.</span></div><p class="sub-xs mt-2">65 words · 28-word shared factual skeleton (~10M members, &gt;80% non-members, no legal obligation) + 37-word critical framing.</p></div>` },
-        { code: 'IM · Result + Mitigating Context', badge: 'badge-mit', pages: '1 page (Card + 68-word box)', cls: 'b-mit',
-          body: `<div class="box"><p class="sub-xs" style="border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:10px;">Same Card Result &amp; Scan as Arm I, followed directly by:</p><div class="quote-box"><div class="kicker" style="margin-bottom:6px;">Historische Einordnung</div><span class="hl-shared">Zwischen 1925 und 1945 traten rund zehn Millionen Menschen der NSDAP bei; über 80 Prozent der erwachsenen Bevölkerung blieben der Partei fern. Eine gesetzliche Beitrittspflicht gab es nicht.</span> <span class="hl-mit">Historiker betonen zugleich den erheblichen Anpassungsdruck im Alltag der Diktatur: Im beruflichen und sozialen Umfeld drohten ohne Parteibuch oft Nachteile, sodass ein Beitritt häufig aus Opportunismus oder Anpassung erfolgte. Eine Karteikarte allein lässt keinen sicheren Schluss auf persönliche Gesinnung zu.</span></div><p class="sub-xs mt-2">68 words · Identical 28-word shared factual skeleton + 40-word mitigating framing.</p></div>` }
+        { code: 'IC · Result + Critical Context', badge: 'badge-crit', pages: '1 page (Card + 56-word box)', cls: 'b-crit',
+          body: `<div class="box"><p class="sub-xs" style="border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:10px;">Same Card Result &amp; Scan as Arm I, followed directly by:</p><div class="quote-box"><div class="kicker" style="margin-bottom:6px;">Historische Einordnung</div><span class="hl-shared">Zwischen 1925 und 1945 traten rund zehn Millionen Menschen der NSDAP bei.</span> <span class="hl-crit">Historiker betonen die Freiwilligkeit und politische Bedeutung dieses Schritts: Eine gesetzliche Beitrittspflicht gab es nicht, und die große Mehrheit der Erwachsenen blieb der Partei fern. Wer ein Parteibuch beantragte, traf eine aktive Entscheidung – erst durch diese breite Basis konnte die Diktatur im Alltag funktionieren.</span></div><p class="sub-xs mt-2">56 words · 12-word neutral opening + 44-word critical framing (79% framing share).</p></div>` },
+        { code: 'IM · Result + Mitigating Context', badge: 'badge-mit', pages: '1 page (Card + 55-word box)', cls: 'b-mit',
+          body: `<div class="box"><p class="sub-xs" style="border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:10px;">Same Card Result &amp; Scan as Arm I, followed directly by:</p><div class="quote-box"><div class="kicker" style="margin-bottom:6px;">Historische Einordnung</div><span class="hl-shared">Zwischen 1925 und 1945 traten rund zehn Millionen Menschen der NSDAP bei.</span> <span class="hl-mit">Historiker betonen den erheblichen Anpassungsdruck im Alltag der Diktatur: Im beruflichen und sozialen Umfeld drohten ohne Parteibuch oft spürbare Nachteile, sodass ein Beitritt häufig aus Opportunismus oder Anpassung erfolgte. Eine Karteikarte allein lässt daher keinen sicheren Schluss auf persönliche Gesinnung oder Überzeugung zu.</span></div><p class="sub-xs mt-2">55 words · Identical 12-word neutral opening + 43-word mitigating framing (78% framing share).</p></div>` }
       ],
       none: [
         { code: 'K · Control', badge: 'badge-info', pages: '0 result pages before outcomes', cls: '',
           body: `<div class="box-dashed"><div class="kicker">Neutral Transition Screen</div><p class="mt-2" style="margin-bottom:6px;">Vielen Dank für Ihre Angaben. Bevor wir Ihnen das Ergebnis der Archivsuche zeigen, bitten wir Sie noch um einige allgemeine Einschätzungen.</p><p class="sub-xs"><em>Identical to Card Control; unadorned No-Card result is shown at Step 7.</em></p></div>` },
         { code: 'I · Result Only', badge: 'badge-info', pages: '1 page (named result + archive note)', cls: 'b-primary',
           body: `<div class="box"><p style="margin:0 0 8px;font-weight:700;">Ergebnis der Suche</p><p style="margin:0 0 10px;">Wir haben in der Mitgliederkartei der NSDAP <strong>keine</strong> Karte gefunden, die zu Ihren Angaben zu [Name] passt.</p><p class="sub-xs" style="border-top:1px solid var(--border);padding-top:8px;"><em>Hinweis zur Quellenlage:</em> Die überlieferte Kartei ist unvollständig – für etwa jedes zehnte Mitglied fehlt die Karte, und digitale Suchen finden rund drei von vier tatsächlichen Mitgliedern.</p></div>` },
-        { code: 'IC · No-Card + Critical Context', badge: 'badge-crit', pages: '1 page (Result + 62-word box)', cls: 'b-crit',
-          body: `<div class="box"><p class="sub-xs" style="border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:10px;">Same No-Card Result &amp; Archive Note as Arm I, followed directly by:</p><div class="quote-box"><div class="kicker" style="margin-bottom:6px;">Historische Einordnung</div><span class="hl-shared">Über 80 Prozent der erwachsenen Bevölkerung in Deutschland und Österreich gehörten der NSDAP nie an. Eine gesetzliche Beitrittspflicht gab es nicht.</span> <span class="hl-crit">Historiker warnen jedoch davor, eine fehlende Karte als Beleg für Distanz zum Regime zu deuten. Millionen Menschen ohne Parteibuch trugen den NS-Staat dennoch aktiv mit – etwa in der Wehrmacht, in NS-Organisationen oder im Alltag. Eine ergebnislose Suche bedeutet keine historische Entlastung.</span></div><p class="sub-xs mt-2">62 words · 21-word shared factual skeleton (&gt;80% non-members, no legal obligation) + 41-word critical framing.</p></div>` },
-        { code: 'IM · No-Card + Mitigating Context', badge: 'badge-mit', pages: '1 page (Result + 61-word box)', cls: 'b-mit',
-          body: `<div class="box"><p class="sub-xs" style="border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:10px;">Same No-Card Result &amp; Archive Note as Arm I, followed directly by:</p><div class="quote-box"><div class="kicker" style="margin-bottom:6px;">Historische Einordnung</div><span class="hl-shared">Über 80 Prozent der erwachsenen Bevölkerung in Deutschland und Österreich gehörten der NSDAP nie an. Eine gesetzliche Beitrittspflicht gab es nicht.</span> <span class="hl-mit">Historiker weisen jedoch darauf hin, dass ein fehlendes Parteibuch trotz erheblichen sozialen und beruflichen Drucks im Alltag der Diktatur eine reale Grenze markierte: Wer der Partei nicht beitrat, verzichtete auf Privilegien und Karrierechancen und blieb zumindest formal außerhalb der Staatspartei.</span></div><p class="sub-xs mt-2">61 words · Identical 21-word shared factual skeleton + 40-word mitigating framing.</p></div>` }
+        { code: 'IC · No-Card + Critical Context', badge: 'badge-crit', pages: '1 page (Result + 52-word box)', cls: 'b-crit',
+          body: `<div class="box"><p class="sub-xs" style="border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:10px;">Same No-Card Result &amp; Archive Note as Arm I, followed directly by:</p><div class="quote-box"><div class="kicker" style="margin-bottom:6px;">Historische Einordnung</div><span class="hl-shared">Die große Mehrheit der Bevölkerung gehörte der NSDAP nie an.</span> <span class="hl-crit">Historiker warnen jedoch davor, eine fehlende Karte als Beleg für Distanz zum Regime zu deuten. Millionen Menschen ohne Parteibuch trugen den NS-Staat dennoch aktiv mit – etwa in der Wehrmacht, in NS-Organisationen oder im Alltag. Eine ergebnislose Suche bedeutet daher keine historische Entlastung.</span></div><p class="sub-xs mt-2">52 words · 10-word neutral opening + 42-word critical framing (81% framing share).</p></div>` },
+        { code: 'IM · No-Card + Mitigating Context', badge: 'badge-mit', pages: '1 page (Result + 50-word box)', cls: 'b-mit',
+          body: `<div class="box"><p class="sub-xs" style="border-bottom:1px solid var(--border);padding-bottom:6px;margin-bottom:10px;">Same No-Card Result &amp; Archive Note as Arm I, followed directly by:</p><div class="quote-box"><div class="kicker" style="margin-bottom:6px;">Historische Einordnung</div><span class="hl-shared">Die große Mehrheit der Bevölkerung gehörte der NSDAP nie an.</span> <span class="hl-mit">Historiker weisen zugleich darauf hin, dass ein fehlendes Parteibuch trotz erheblichen sozialen und beruflichen Drucks im Alltag der Diktatur eine reale Grenze markierte: Wer der Partei nicht beitrat, verzichtete auf Privilegien und Karrierechancen und blieb zumindest formal außerhalb der Staatspartei.</span></div><p class="sub-xs mt-2">50 words · Identical 10-word neutral opening + 40-word mitigating framing (80% framing share).</p></div>` }
       ]
     };
 
@@ -368,19 +368,19 @@
 
     const HEADLINES = [
       { code: 1, slant: 'Mitigating / Pressure', badge: 'badge-mit',
-        title: 'Beruflicher Druck und Anpassung: Warum viele Deutsche trotz Zweifeln in die NSDAP eintraten',
-        deliver: 'At Step 9 (after debrief), respondent reads a 121-word factual article on career &amp; social pressure in workplaces, civil service, and 1922–1927 Hitler Youth cohorts.' },
-      { code: 2, slant: 'Mitigating / Nuance', badge: 'badge-mit',
-        title: 'Zwischen Alltag und Diktatur: Was ein Parteibuch über die persönliche Haltung aussagt – und was nicht',
-        deliver: 'At Step 9, respondent reads a 106-word factual article on the limits of inferring personal ideology from formal membership alone and additional historical sources.' },
+        title: 'Alltag unter Anpassungsdruck: Wie Angst vor beruflichen und sozialen Nachteilen das Verhalten prägte',
+        deliver: 'At Step 9 (after debrief), respondent reads a 120-word factual article on career &amp; social pressure in workplaces, civil service, and 1922–1927 Hitler Youth cohorts.' },
+      { code: 2, slant: 'Mitigating / Gray Zones', badge: 'badge-mit',
+        title: 'Zwischen Anpassung und Zwang: Warum Historiker vor pauschalen Urteilen über einfache Deutsche warnen',
+        deliver: 'At Step 9, respondent reads a 95-word factual article on everyday gray zones under dictatorship and why sparse records alone do not support sweeping verdicts.' },
       { code: 3, slant: 'Neutral / Archival', badge: 'badge-info',
         title: 'Die NSDAP-Mitgliederkartei: Wie Historiker heute mit den Millionen Karteikarten arbeiten',
-        deliver: 'At Step 9, respondent reads a 118-word archival explainer on the Berlin Document Center, US National Archives microfilms, and digitization.' },
-      { code: 4, slant: 'Critical / Choice', badge: 'badge-crit',
-        title: 'Freiwillige Entscheidung: Warum die meisten Deutschen ohne Parteibuch blieben – und wer dennoch beitrat',
-        deliver: 'At Step 9, respondent reads a 102-word factual article on the absence of legal compulsion and why &gt;80% of adults never joined.' },
+        deliver: 'At Step 9, respondent reads a 120-word archival explainer on the Berlin Document Center, US National Archives microfilms, and digitization.' },
+      { code: 4, slant: 'Critical / Consent', badge: 'badge-crit',
+        title: 'Breite Zustimmung statt bloßer Zwang: Wie freiwillig viele Deutsche den Nationalsozialismus unterstützten',
+        deliver: 'At Step 9, respondent reads a 99-word factual article on broad voluntary support, individual party applications, and the 1933–1937 admission freeze.' },
       { code: 5, slant: 'Critical / Complicity', badge: 'badge-crit',
-        title: 'Mitmachen im Alltag: Wie Millionen Deutsche das NS-Regime mit und ohne Parteibuch stützten',
+        title: 'Mitmachen im Alltag: Wie Millionen Deutsche das NS-Regime – mit und ohne Parteibuch – aktiv stützten',
         deliver: 'At Step 9, respondent reads a 101-word factual article on everyday participation, Wehrmacht, NS organizations, and regime support beyond party rolls.' },
       { code: 0, slant: 'Opt-Out / Avoidance', badge: 'badge-warn',
         title: 'Keinen dieser Beiträge – ich möchte am Ende keinen Hintergrundbeitrag lesen',
@@ -410,7 +410,7 @@
         <p style="font-weight:700;margin:8px 0 6px;">„${h.title}“</p>
         <p class="sub-xs" style="margin-bottom:10px;">${h.deliver}</p>
         <div class="box sub-xs" style="color:var(--fg);">
-          <strong>Coding:</strong> <em>Mitigating/Nuance (1–2)</em>, <em>Neutral (3)</em>, <em>Critical (4–5)</em>, and <em>Opt-Out (0)</em> — directly comparable across K, I, IC, and IM (valence mapping validated in Prolific pilot).
+          <strong>Coding:</strong> <em>Mitigating (1–2)</em>, <em>Neutral (3)</em>, <em>Critical (4–5)</em>, and <em>Opt-Out (0)</em> — aligned identically in both Card and No-Card strata across K, I, IC, and IM (verified in Prolific pilot).
         </div>
       `;
     }
